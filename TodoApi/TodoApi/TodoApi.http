@@ -1,0 +1,24 @@
+@TodoApi_HostAddress = https://localhost:7003
+
+GET {{TodoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{TodoApi_HostAddress}}/api/tasks
+Accept: application/json
+
+###
+
+POST {{TodoApi_HostAddress}}/api/tasks
+Content-Type: application/json
+
+{
+  "taskName": "Install Chrome 456"
+}
+
+###
+
+DELETE {{TodoApi_HostAddress}}/api/tasks/4
+
+###
