@@ -14,7 +14,10 @@ builder.Services.AddCors(options =>
     options.AddPolicy("ReactPolicy",
         policy =>
         {
-            policy.WithOrigins("http://localhost:5174")
+            policy.WithOrigins("http://localhost:5174",
+                "http://localhost:5173",
+                "https://lively-mud-0949d051e.7.azurestaticapps.net"
+                )
                   .AllowAnyHeader()
                   .AllowAnyMethod();
         });

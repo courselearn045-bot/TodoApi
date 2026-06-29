@@ -22,3 +22,18 @@ Content-Type: application/json
 DELETE {{TodoApi_HostAddress}}/api/tasks/4
 
 ###
+
+
+GET  https://todoapi-gqcffee6ekdmf6cp.canadacentral-01.azurewebsites.net/api/tasks
+Accept: application/json
+
+###
+
+POST https://todoapi-gqcffee6ekdmf6cp.canadacentral-01.azurewebsites.net/api/tasks
+Content-Type: application/json
+
+{
+  "taskName": "Azure Managed Identity Test"
+}
+
+###
